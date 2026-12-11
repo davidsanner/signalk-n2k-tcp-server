@@ -1,0 +1,39 @@
+{
+  "name": "signalk-n2k-tcp-server",
+  "version": "1.0.0",
+  "description": "Streams NMEA 2000 PGNs in Yacht Devices YDWG-02 or Actisense ASCII format to multiple TCP clients",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "signalk-node-server-plugin",
+    "nmea2000",
+    "n2k",
+    "ydwg",
+    "actisense",
+    "tcp"
+  ],
+  "signalk": {
+    "displayName": "NMEA 2000 TCP Server (YDWG / Actisense)"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidsanner/signalk-n2k-tcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davidsanner/signalk-n2k-tcp-server/issues"
+  },
+  "homepage": "https://github.com/davidsanner/signalk-n2k-tcp-server",
+  "author": {
+    "name": "David Sanner"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "peerDependencies": {
+    "@canboat/canboatjs": ">=3.0.0"
+  }
+}
+
